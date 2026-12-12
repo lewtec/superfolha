@@ -7,10 +7,10 @@ require (
 	github.com/go-git/go-git/v5 v5.16.3
 	github.com/golang-jwt/jwt/v5 v5.3.0
 	github.com/google/uuid v1.6.0
-	github.com/gorilla/websocket v1.5.3
+	github.com/gorilla/websocket v1.5.4-0.20240701034025-d67f41855da4
 	github.com/lewtec/lewkit v0.0.0-20261205213455-4524938a03de
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
-	github.com/reearth/ygo v1.56.2
+	github.com/reearth/ygo v1.59.2
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/crypto v0.60.0
 	golang.org/x/text v0.44.0
