@@ -8,7 +8,7 @@ require (
 	github.com/golang-jwt/jwt/v5 v5.3.0
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/websocket v1.5.3
-	github.com/lewtec/lewkit v0.0.0-20261205213455-4524938a03de
+	github.com/lewtec/lewkit v0.0.0-20261221172811-37f70db87f16
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
 	github.com/reearth/ygo v1.56.2
 	github.com/stretchr/testify v1.12.1
